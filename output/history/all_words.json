@@ -1544,7 +1544,10 @@
     "imperiousness",
     "malediction",
     "abhorrence",
-    "brooding"
+    "brooding",
+    "autonomous",
+    "synthesizable",
+    "cryptographic"
   ],
-  "last_updated": "2026-12-04T14:24:09.946088"
+  "last_updated": "2026-12-04T18:45:33.581978"
 }
